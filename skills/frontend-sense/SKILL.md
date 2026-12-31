@@ -45,13 +45,24 @@ Pick one mode per screen and state it before building. Do not mix them.
 - **Quiet surface:** Use a white or near-white background, or its dark-mode equivalent, with near-black text. Separate regions with space first, a soft tint second, and a hairline last.
 - **Two-tone text:** Put the name in the strong color and its context in gray on the same line, such as **Orderhub** Menu management. Prefer this over a second line, a badge, or a smaller size.
 - **Color lives in small objects:** Put color in icons, one chart highlight, a status, or the primary action. Keep text, borders, and large surfaces neutral.
-- **Rows without boxes:** A list is an aligned icon, name, context, and right-aligned value with generous row height. Do not draw a card around each row.
+- **Rows without boxes, for records people read:** A list is an aligned icon, name, context, and right-aligned value with generous row height. Do not draw a card around each row. This does not apply to things people choose by appearance.
 - **Compose the frame first:** Settle the sidebar, content width, and gaps between regions before styling what is inside. Use one radius scale and one spacing scale.
 - **Comfortable reading:** Keep body text between 45 and 75 characters per line, and leave clearly more space between groups than within them.
 
-### Next-level detail (one per screen)
+### Showcase composition
 
-Add one detail that belongs to this product or person. It must come from the content, still make sense when static, and never slow down the main task.
+Clean is the base, not the result. A tidy page that looks the same from top to bottom is unfinished.
+
+- **Show what people choose by appearance:** Themes, templates, products, photos, and icons need real previews, large enough to compare. A text list of visual products is a failure, even when it is tidy.
+- **Give one section the lead:** Make the strongest proof of the product clearly larger or more immersive than the rest.
+- **Vary the rhythm:** Do not use the same layout for more than two sections in a row, such as a title on the left with rows on the right.
+- **Use empty space on purpose:** Space should frame something. A half-empty column beside a long list is leftover space.
+
+### Next-level detail (one per page)
+
+Add one detail that belongs to this product or person. It must come from the content, still make sense when static, and never slow down the main task. Enlarged logo shapes and background decoration do not count.
+
+Connect the detail to the real product. For example, a name typed by the visitor should appear on the actual invitation preview, not only in a sample message.
 
 - **Showcase screen:** real content the visitor can play with, an object placed inside the headline, a hand-drawn note, or an illustration that tells a true story.
 - **Work screen:** a precise detail instead of a decorative one, such as live counts in the sidebar, a tree line that shows nesting, or one highlighted range in a chart.
@@ -89,6 +100,8 @@ If the clean base is not finished, do not add the detail yet.
 
 ## Finish Check
 
+When improving an existing showcase page, first compare before and after screenshots side by side. Name the biggest visible change in one sentence. If it is only alignment, borders, or spacing, the redesign is not done; if the page was already good, say so instead of adding decoration.
+
 1. Name the main job after looking at the screen for five seconds. If that is hard, fix the hierarchy.
 2. Remove one element at a time. If the task is still clear without it, leave it out.
 3. Test with realistic content: long names, zero rows, many rows, an error, and slow loading.
@@ -99,6 +112,8 @@ If the clean base is not finished, do not add the detail yet.
 - Choosing components before naming the user's main job
 - Making an unusual layout only to look different
 - Copying a landing-page style into an internal tool
+- Describing a visual product in words where a preview should be
+- Covering part of a preview, date, or label with another element
 - Declaring a UI finished without looking at it rendered
 
 ## Gotchas

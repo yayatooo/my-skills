@@ -18,7 +18,7 @@ Report what changed for the user of the system, not every step taken to get ther
 1. **One module, one report:** Combine validation, field mapping, error handling, and similar parts into the module they belong to. Never number sub-steps such as `1.1a` or `1.1b`.
 2. **Report in chat by default:** Create a Markdown file only when the user asks, or when the repository already requires one. Update the existing file instead of adding another.
 3. **Lead with the outcome:** The first sentence says whether the module works and what it now does.
-4. **Match length to risk:** Routine work gets at most 8 lines. Go longer only for data loss, security, money, a breaking change, or a decision the user must make.
+4. **Match length to risk:** Routine work gets at most 8 lines and about 120 words, with one fact per line. Go longer only for data loss, security, money, a breaking change, or a decision the user must make.
 5. **Keep routine problems out:** Omit an error that was found and fixed during the work unless it changes how the user should use, deploy, or maintain the module.
 6. **Never hide what matters:** Always state failed or skipped checks, known limits, and unfinished scope, even when that makes the report longer.
 7. **Report at milestones:** Do not post a checkpoint per file or sub-step. Interrupt only for a blocker or a decision.
@@ -48,6 +48,7 @@ Example:
 - Creating `checkpoint-1.md`, `import-validation-notes.md`, or a file per sub-step
 - Splitting one module into numbered parts that the user never asked to track
 - Describing a small fix with words such as "critical" or "comprehensive"
+- Packing several results into one long bullet to stay under the line limit
 - Listing every edited file when the diff already shows it
 - Writing a short report that leaves out a failed test
 

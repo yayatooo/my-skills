@@ -13,6 +13,14 @@ All examples were inspected as still screenshots. Motion was described by the ow
 | [62folios](https://62folios.web.id/) | Partly like | A source for finding more examples; not a rule by itself. | None |
 | Audio settings sheet, dark with gold selection | Slop | A bordered card per option, two title styles for the same level, taglines in five colors, and a selected item marked by border, glow, tint, icon, and check. | One container; gray text; two selection signals at most |
 
+## Test result: wedding invitation landing page
+
+The first version of this skill produced a tidy page that the owner called "not much changes".
+
+- **Worked:** personal copy, a guest-name input based on a real feature, fewer boxes, no invented facts.
+- **Failed:** invitation themes became a text list without previews, most sections repeated the same two-column layout, and large logo shapes stood in for a real idea.
+- **Lesson:** removing noise makes a page comfortable; showing the product makes it memorable. A showcase page needs both.
+
 ## Do not copy from the liked examples
 
 - The finance dashboard is a concept image. Some gray text looks too faint, and real data will be longer than its labels.
